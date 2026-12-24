@@ -2,10 +2,11 @@
 
 # Paras Raju
 
-**Trying to get into open-source community, building projects i need and maybe someone else looking for it.**
+**Trying to get into open-source community, building projects i need and maybe someone else looking for**
 
 [![npm](https://img.shields.io/badge/npm-parasraju-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~parasraju)
-[![Plumber](https://img.shields.io/badge/Plumber-plumber--linter-2ea44f?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/plumber-linter)
+[![Portfolio](https://img.shields.io/badge/Portfolio-parasraju.github.io-181717?style=flat-square&logo=github&logoColor=white)](https://parasraju.github.io/portfolio/)
+[![Plumber site](https://img.shields.io/badge/Plumber-site-2ea44f?style=flat-square&logo=cloudflare&logoColor=white)](https://plumber-7dv.pages.dev/)
 [![GitHub followers](https://img.shields.io/github/followers/parasraju?style=flat-square&label=followers&color=181717)](https://github.com/parasraju?tab=followers)
 
 </div>
