@@ -29,12 +29,3 @@ I build small, focused tools for developers — mostly around CI/CD security, bi
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## Activity
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=parasraju&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=parasraju&layout=compact&hide_border=true&theme=transparent)
-
-</div>
