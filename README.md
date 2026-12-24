@@ -2,7 +2,7 @@
 
 # Paras Raju
 
-**Developer tools & security-focused open source**
+**Trying to get into open-source community, building projects i need and maybe someone else looking for it.**
 
 [![npm](https://img.shields.io/badge/npm-parasraju-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~parasraju)
 [![Plumber](https://img.shields.io/badge/Plumber-plumber--linter-2ea44f?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/plumber-linter)
