@@ -5,6 +5,7 @@
 **Developer tools & security-focused open source**
 
 [![npm](https://img.shields.io/badge/npm-parasraju-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~parasraju)
+[![Plumber](https://img.shields.io/badge/Plumber-plumber--linter-2ea44f?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/plumber-linter)
 [![GitHub followers](https://img.shields.io/github/followers/parasraju?style=flat-square&label=followers&color=181717)](https://github.com/parasraju?tab=followers)
 
 </div>
@@ -24,8 +25,14 @@ I build small, focused tools for developers — mostly around CI/CD security, bi
 ## Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
