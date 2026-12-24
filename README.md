@@ -10,7 +10,7 @@
 
 </div>
 
-I build small, focused tools for developers — mostly around CI/CD security, binary analysis, and safe handling of secrets. Everything below is published on npm and actively maintained.
+ Everything below is published on npm and actively maintained.
 
 ## Packages
 
